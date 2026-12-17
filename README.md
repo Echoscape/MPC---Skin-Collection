@@ -1,34 +1,38 @@
 # MPC Skin Collection
 
-Touch-screen skins for Akai MPC standalone plugins (MPC Live 3, Live II, One, X, Key and Force), by **ECHOSCAPE**.
+ECHOSCAPE reskins for MPC standalone instruments (MPC Live 3, Live II, One, X, Key and Force): new colour schemes and
+original artwork over the instruments' touch-screen panels.
 
-## ECHOSCAPE plugins
+## Install
 
-Skins for the 17 ECHOSCAPE plugins, all artwork original. Each folder holds the plugin's complete `Plugin Skins`
-folder (backgrounds, knobs, page layout `TUI.json` and Q-Link map `Q-Links.json`) and a `preview.png`.
+Each folder is named like the instrument's own folder on your MPC drive and holds only the images the skin changes.
+Copy its `Plugin Skins` folder **over** the instrument's existing `Plugin Skins` folder, letting it replace files of
+the same name. The instrument's own knob animations and page layouts stay as they are.
 
-**Install / restore:** copy `ECHOSCAPE - VST - <Name>/Plugin Skins` over the same folder inside
-`VST2 Plugins/ECHOSCAPE - VST - <Name>/` on your MPC drive, then reload the plugin. These are the skins the plugins
-ship with, so this also restores a skin you have changed.
+1. **Back up first:** copy the instrument's original `Plugin Skins` folder somewhere safe. Restoring it (or
+   reinstalling the instrument) undoes the skin.
+2. Copy this repo's `<instrument folder>/Plugin Skins` over the one in the instrument's folder on your MPC.
+3. Reload the instrument.
 
-| Plugin | Type | Preview |
-|---|---|---|
-| **Aurora FM**<br>16-voice textural FM synth | instrument | <img src="ECHOSCAPE%20Plugins/Aurora%20FM/preview.png" width="360"> |
-| **Cosmos Grain**<br>Three-stream granular effect | effect | <img src="ECHOSCAPE%20Plugins/Cosmos%20Grain/preview.png" width="360"> |
-| **Glitch Grid**<br>14-lane step-sequenced multi-effect | effect | <img src="ECHOSCAPE%20Plugins/Glitch%20Grid/preview.png" width="360"> |
-| **Grain Ghost**<br>Realtime granular effect | effect | <img src="ECHOSCAPE%20Plugins/Grain%20Ghost/preview.png" width="360"> |
-| **Halo Tune**<br>Key-snapping harmonic sweetener | effect | <img src="ECHOSCAPE%20Plugins/Halo%20Tune/preview.png" width="360"> |
-| **Hive Mind**<br>Generative 8-voice groove instrument | instrument | <img src="ECHOSCAPE%20Plugins/Hive%20Mind/preview.png" width="360"> |
-| **Kage Groove**<br>Groove box: loop slicer, acid bass, drums, FX lanes | instrument | <img src="ECHOSCAPE%20Plugins/Kage%20Groove/preview.png" width="360"> |
-| **Kitsune Vox**<br>Pad-played vocal chop instrument | instrument | <img src="ECHOSCAPE%20Plugins/Kitsune%20Vox/preview.png" width="360"> |
-| **Lantern Drums**<br>8-instrument layered drum machine | instrument | <img src="ECHOSCAPE%20Plugins/Lantern%20Drums/preview.png" width="360"> |
-| **Loop Kaiten**<br>16-step loop-slicing effect sequencer | effect | <img src="ECHOSCAPE%20Plugins/Loop%20Kaiten/preview.png" width="360"> |
-| **Mono Eye**<br>Monophonic wobble-bass synth | instrument | <img src="ECHOSCAPE%20Plugins/Mono%20Eye/preview.png" width="360"> |
-| **Neon Foundry**<br>Modulation-heavy poly synth | instrument | <img src="ECHOSCAPE%20Plugins/Neon%20Foundry/preview.png" width="360"> |
-| **Overdrive Kizuna**<br>8-slot real-time multi-effect | effect | <img src="ECHOSCAPE%20Plugins/Overdrive%20Kizuna/preview.png" width="360"> |
-| **Overgrowth**<br>Generative botanica instrument | instrument | <img src="ECHOSCAPE%20Plugins/Overgrowth/preview.png" width="360"> |
-| **Prism Shift**<br>Spectral / resynthesis sound-design effect | effect | <img src="ECHOSCAPE%20Plugins/Prism%20Shift/preview.png" width="360"> |
-| **Splinter**<br>Loop slicer and slice sequencer | instrument | <img src="ECHOSCAPE%20Plugins/Splinter/preview.png" width="360"> |
-| **Step Shrine**<br>Polymetric step-sequencer synth | instrument | <img src="ECHOSCAPE%20Plugins/Step%20Shrine/preview.png" width="360"> |
+Instrument updates from Akai may put the original images back; copy the skin again afterwards.
 
-MIT licence, © 2026 ECHOSCAPE.
+## Skins
+
+| Instrument | Preview |
+|---|---|
+| **Hype**<br>`AIR Music Technology - MPC - Hype` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Hype/preview.png" width="480"> |
+| **Iona**<br>`AIR Music Technology - MPC - Iona` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Iona/preview.png" width="480"> |
+| **Jura**<br>`AIR Music Technology - MPC - Jura` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Jura/preview.png" width="480"> |
+| **Sub Factory**<br>`AIR Music Technology - Qubiq - Sub Factory` | <img src="AIR%20Music%20Technology%20-%20Qubiq%20-%20Sub%20Factory/preview.png" width="480"> |
+| **Vintage Andromeda**<br>`AIR Music Technology - MPC - Vintage Andromeda` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Vintage%20Andromeda/preview.png" width="480"> |
+| **Vintage CS**<br>`AIR Music Technology - MPC - Vintage CS` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Vintage%20CS/preview.png" width="480"> |
+| **Vintage Jup**<br>`AIR Music Technology - MPC - Vintage Jup` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Vintage%20Jup/preview.png" width="480"> |
+| **Vintage Matrix**<br>`AIR Music Technology - MPC - Vintage Matrix` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Vintage%20Matrix/preview.png" width="480"> |
+| **Vintage Memorymoog**<br>`AIR Music Technology - MPC - Vintage Memorymoog` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Vintage%20Memorymoog/preview.png" width="480"> |
+| **Vintage Pro**<br>`AIR Music Technology - MPC - Vintage Pro` | <img src="AIR%20Music%20Technology%20-%20MPC%20-%20Vintage%20Pro/preview.png" width="480"> |
+| **Analog Dreams**<br>`Native Instruments - Qubiq - Analog Dreams` | <img src="Native%20Instruments%20-%20Qubiq%20-%20Analog%20Dreams/preview.png" width="480"> |
+| **Odyssey**<br>`WayOutWare - MPC - Odyssey` | <img src="WayOutWare%20-%20MPC%20-%20Odyssey/preview.png" width="480"> |
+
+Unofficial fan reskins by ECHOSCAPE, not affiliated with or endorsed by Akai Professional, AIR Music Technology,
+Native Instruments or WayOutWare. The instruments, their names and their original artwork belong to their owners; this
+repository contains only the restyled images, and you need the instruments themselves to use them.
