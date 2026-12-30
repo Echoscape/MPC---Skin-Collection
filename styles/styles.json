@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "skin-delay-pro-cartoon",
+  "plugin": "Delay Pro",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Delay Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-delay-pro-glitch",
+  "plugin": "Delay Pro",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Delay Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-delay-pro-neon",
+  "plugin": "Delay Pro",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Delay Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-delay-pro-sakura",
+  "plugin": "Delay Pro",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Delay Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-delay-pro-street-stencil",
+  "plugin": "Delay Pro",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Delay Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-flavor-pro-cartoon",
+  "plugin": "Flavor Pro",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Flavor Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-flavor-pro-glitch",
+  "plugin": "Flavor Pro",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Flavor Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-flavor-pro-neon",
+  "plugin": "Flavor Pro",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Flavor Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-flavor-pro-sakura",
+  "plugin": "Flavor Pro",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Flavor Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-flavor-pro-street-stencil",
+  "plugin": "Flavor Pro",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Flavor Pro",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-fly-tape-ii-cartoon",
+  "plugin": "Fly Tape II",
+  "style": "Cartoon",
+  "folder": "MSXII Sound Design - Qubiq - Fly Tape II",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-fly-tape-ii-glitch",
+  "plugin": "Fly Tape II",
+  "style": "Glitch",
+  "folder": "MSXII Sound Design - Qubiq - Fly Tape II",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-fly-tape-ii-neon",
+  "plugin": "Fly Tape II",
+  "style": "Neon",
+  "folder": "MSXII Sound Design - Qubiq - Fly Tape II",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-fly-tape-ii-sakura",
+  "plugin": "Fly Tape II",
+  "style": "Sakura",
+  "folder": "MSXII Sound Design - Qubiq - Fly Tape II",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-fly-tape-ii-street-stencil",
+  "plugin": "Fly Tape II",
+  "style": "Street Stencil",
+  "folder": "MSXII Sound Design - Qubiq - Fly Tape II",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-hype-cartoon",
+  "plugin": "Hype",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Hype",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-hype-glitch",
+  "plugin": "Hype",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Hype",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-hype-neon",
+  "plugin": "Hype",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Hype",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-hype-sakura",
+  "plugin": "Hype",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Hype",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-hype-street-stencil",
+  "plugin": "Hype",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Hype",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-iona-cartoon",
+  "plugin": "Iona",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Iona",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-iona-glitch",
+  "plugin": "Iona",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Iona",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-iona-neon",
+  "plugin": "Iona",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Iona",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-iona-sakura",
+  "plugin": "Iona",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Iona",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-iona-street-stencil",
+  "plugin": "Iona",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Iona",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-jura-cartoon",
+  "plugin": "Jura",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Jura",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-jura-chorus-cartoon",
+  "plugin": "Jura Chorus",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Jura Chorus",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-jura-chorus-glitch",
+  "plugin": "Jura Chorus",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Jura Chorus",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-jura-chorus-neon",
+  "plugin": "Jura Chorus",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Jura Chorus",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-jura-chorus-sakura",
+  "plugin": "Jura Chorus",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Jura Chorus",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-jura-chorus-street-stencil",
+  "plugin": "Jura Chorus",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Jura Chorus",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-jura-glitch",
+  "plugin": "Jura",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Jura",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-jura-neon",
+  "plugin": "Jura",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Jura",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-jura-sakura",
+  "plugin": "Jura",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Jura",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-jura-street-stencil",
+  "plugin": "Jura",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Jura",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-lo-fly-dirt-cartoon",
+  "plugin": "Lo Fly Dirt",
+  "style": "Cartoon",
+  "folder": "MSXII Sound Design - Qubiq - Lo Fly Dirt",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-lo-fly-dirt-glitch",
+  "plugin": "Lo Fly Dirt",
+  "style": "Glitch",
+  "folder": "MSXII Sound Design - Qubiq - Lo Fly Dirt",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-lo-fly-dirt-neon",
+  "plugin": "Lo Fly Dirt",
+  "style": "Neon",
+  "folder": "MSXII Sound Design - Qubiq - Lo Fly Dirt",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-lo-fly-dirt-sakura",
+  "plugin": "Lo Fly Dirt",
+  "style": "Sakura",
+  "folder": "MSXII Sound Design - Qubiq - Lo Fly Dirt",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-lo-fly-dirt-street-stencil",
+  "plugin": "Lo Fly Dirt",
+  "style": "Street Stencil",
+  "folder": "MSXII Sound Design - Qubiq - Lo Fly Dirt",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-mini-d-cartoon",
+  "plugin": "Mini D",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Mini D",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-mini-d-glitch",
+  "plugin": "Mini D",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Mini D",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-mini-d-neon",
+  "plugin": "Mini D",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Mini D",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-mini-d-sakura",
+  "plugin": "Mini D",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Mini D",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-mini-d-street-stencil",
+  "plugin": "Mini D",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Mini D",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-multiband-filterbank-cartoon",
+  "plugin": "Multiband Filterbank",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - Qubiq - AIR Multiband Filterbank",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-multiband-filterbank-glitch",
+  "plugin": "Multiband Filterbank",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - Qubiq - AIR Multiband Filterbank",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-multiband-filterbank-neon",
+  "plugin": "Multiband Filterbank",
+  "style": "Neon",
+  "folder": "AIR Music Technology - Qubiq - AIR Multiband Filterbank",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-multiband-filterbank-sakura",
+  "plugin": "Multiband Filterbank",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - Qubiq - AIR Multiband Filterbank",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-multiband-filterbank-street-stencil",
+  "plugin": "Multiband Filterbank",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - Qubiq - AIR Multiband Filterbank",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-odyssey-cartoon",
+  "plugin": "Odyssey",
+  "style": "Cartoon",
+  "folder": "WayOutWare - MPC - Odyssey",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-odyssey-glitch",
+  "plugin": "Odyssey",
+  "style": "Glitch",
+  "folder": "WayOutWare - MPC - Odyssey",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-odyssey-neon",
+  "plugin": "Odyssey",
+  "style": "Neon",
+  "folder": "WayOutWare - MPC - Odyssey",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-odyssey-sakura",
+  "plugin": "Odyssey",
+  "style": "Sakura",
+  "folder": "WayOutWare - MPC - Odyssey",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-odyssey-street-stencil",
+  "plugin": "Odyssey",
+  "style": "Street Stencil",
+  "folder": "WayOutWare - MPC - Odyssey",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-opx-4-cartoon",
+  "plugin": "OPx-4",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - OPx-4",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-opx-4-glitch",
+  "plugin": "OPx-4",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - OPx-4",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-opx-4-neon",
+  "plugin": "OPx-4",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - OPx-4",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-opx-4-sakura",
+  "plugin": "OPx-4",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - OPx-4",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-opx-4-street-stencil",
+  "plugin": "OPx-4",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - OPx-4",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-soft-clipper-cartoon",
+  "plugin": "Soft Clipper",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Soft Clipper",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-soft-clipper-glitch",
+  "plugin": "Soft Clipper",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Soft Clipper",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-soft-clipper-neon",
+  "plugin": "Soft Clipper",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Soft Clipper",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-soft-clipper-sakura",
+  "plugin": "Soft Clipper",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Soft Clipper",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-soft-clipper-street-stencil",
+  "plugin": "Soft Clipper",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Soft Clipper",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-solina-cartoon",
+  "plugin": "Solina",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Solina",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-solina-glitch",
+  "plugin": "Solina",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Solina",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-solina-neon",
+  "plugin": "Solina",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Solina",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-solina-sakura",
+  "plugin": "Solina",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Solina",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-solina-street-stencil",
+  "plugin": "Solina",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Solina",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-sprite-cartoon",
+  "plugin": "Sprite",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Sprite",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-sprite-glitch",
+  "plugin": "Sprite",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Sprite",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-sprite-neon",
+  "plugin": "Sprite",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Sprite",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-sprite-sakura",
+  "plugin": "Sprite",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Sprite",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-sprite-street-stencil",
+  "plugin": "Sprite",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Sprite",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-stage-ep-cartoon",
+  "plugin": "Stage EP",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Stage EP",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-stage-ep-glitch",
+  "plugin": "Stage EP",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Stage EP",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-stage-ep-neon",
+  "plugin": "Stage EP",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Stage EP",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-stage-ep-sakura",
+  "plugin": "Stage EP",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Stage EP",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-stage-ep-street-stencil",
+  "plugin": "Stage EP",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Stage EP",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-studio-strings-cartoon",
+  "plugin": "Studio Strings",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Studio Strings",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-studio-strings-glitch",
+  "plugin": "Studio Strings",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Studio Strings",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-studio-strings-neon",
+  "plugin": "Studio Strings",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Studio Strings",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-studio-strings-sakura",
+  "plugin": "Studio Strings",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Studio Strings",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-studio-strings-street-stencil",
+  "plugin": "Studio Strings",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Studio Strings",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-stutter-cartoon",
+  "plugin": "Stutter",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Stutter",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-stutter-glitch",
+  "plugin": "Stutter",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Stutter",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-stutter-neon",
+  "plugin": "Stutter",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Stutter",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-stutter-sakura",
+  "plugin": "Stutter",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Stutter",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-stutter-street-stencil",
+  "plugin": "Stutter",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Stutter",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-sub-factory-cartoon",
+  "plugin": "Sub Factory",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - Qubiq - Sub Factory",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-sub-factory-glitch",
+  "plugin": "Sub Factory",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - Qubiq - Sub Factory",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-sub-factory-neon",
+  "plugin": "Sub Factory",
+  "style": "Neon",
+  "folder": "AIR Music Technology - Qubiq - Sub Factory",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-sub-factory-sakura",
+  "plugin": "Sub Factory",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - Qubiq - Sub Factory",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-sub-factory-street-stencil",
+  "plugin": "Sub Factory",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - Qubiq - Sub Factory",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-tape-double-track-cartoon",
+  "plugin": "Tape Double Track",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Double Track",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-double-track-glitch",
+  "plugin": "Tape Double Track",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Double Track",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-double-track-neon",
+  "plugin": "Tape Double Track",
+  "style": "Neon",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Double Track",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-double-track-sakura",
+  "plugin": "Tape Double Track",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Double Track",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-double-track-street-stencil",
+  "plugin": "Tape Double Track",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Double Track",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-echo-cartoon",
+  "plugin": "Tape Echo",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Echo",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-echo-glitch",
+  "plugin": "Tape Echo",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Echo",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-echo-neon",
+  "plugin": "Tape Echo",
+  "style": "Neon",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Echo",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-echo-sakura",
+  "plugin": "Tape Echo",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Echo",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-echo-street-stencil",
+  "plugin": "Tape Echo",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Echo",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-saturator-cartoon",
+  "plugin": "Tape Saturator",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Saturator",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-saturator-glitch",
+  "plugin": "Tape Saturator",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Saturator",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-saturator-neon",
+  "plugin": "Tape Saturator",
+  "style": "Neon",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Saturator",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-saturator-sakura",
+  "plugin": "Tape Saturator",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Saturator",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-tape-saturator-street-stencil",
+  "plugin": "Tape Saturator",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - Qubiq - AIR Tape Saturator",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-vintage-andromeda-cartoon",
+  "plugin": "Vintage Andromeda",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Vintage Andromeda",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-andromeda-glitch",
+  "plugin": "Vintage Andromeda",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Vintage Andromeda",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-andromeda-neon",
+  "plugin": "Vintage Andromeda",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Vintage Andromeda",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-andromeda-sakura",
+  "plugin": "Vintage Andromeda",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Vintage Andromeda",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-andromeda-street-stencil",
+  "plugin": "Vintage Andromeda",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Vintage Andromeda",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-cs-cartoon",
+  "plugin": "Vintage CS",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Vintage CS",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-cs-glitch",
+  "plugin": "Vintage CS",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Vintage CS",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-cs-neon",
+  "plugin": "Vintage CS",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Vintage CS",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-cs-sakura",
+  "plugin": "Vintage CS",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Vintage CS",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-cs-street-stencil",
+  "plugin": "Vintage CS",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Vintage CS",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-jup-cartoon",
+  "plugin": "Vintage Jup",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Vintage Jup",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-jup-glitch",
+  "plugin": "Vintage Jup",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Vintage Jup",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-jup-neon",
+  "plugin": "Vintage Jup",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Vintage Jup",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-jup-sakura",
+  "plugin": "Vintage Jup",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Vintage Jup",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-jup-street-stencil",
+  "plugin": "Vintage Jup",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Vintage Jup",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-matrix-cartoon",
+  "plugin": "Vintage Matrix",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Vintage Matrix",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-matrix-glitch",
+  "plugin": "Vintage Matrix",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Vintage Matrix",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-matrix-neon",
+  "plugin": "Vintage Matrix",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Vintage Matrix",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-matrix-sakura",
+  "plugin": "Vintage Matrix",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Vintage Matrix",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-matrix-street-stencil",
+  "plugin": "Vintage Matrix",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Vintage Matrix",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-memorymoog-cartoon",
+  "plugin": "Vintage Memorymoog",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Vintage Memorymoog",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-memorymoog-glitch",
+  "plugin": "Vintage Memorymoog",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Vintage Memorymoog",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-memorymoog-neon",
+  "plugin": "Vintage Memorymoog",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Vintage Memorymoog",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-memorymoog-sakura",
+  "plugin": "Vintage Memorymoog",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Vintage Memorymoog",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-memorymoog-street-stencil",
+  "plugin": "Vintage Memorymoog",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Vintage Memorymoog",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-pro-cartoon",
+  "plugin": "Vintage Pro",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - Vintage Pro",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-pro-glitch",
+  "plugin": "Vintage Pro",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - Vintage Pro",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-pro-neon",
+  "plugin": "Vintage Pro",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - Vintage Pro",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-pro-sakura",
+  "plugin": "Vintage Pro",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - Vintage Pro",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vintage-pro-street-stencil",
+  "plugin": "Vintage Pro",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - Vintage Pro",
+  "kind": "instrument"
+ },
+ {
+  "id": "skin-vocal-distortion-cartoon",
+  "plugin": "Vocal Distortion",
+  "style": "Cartoon",
+  "folder": "AIR Music Technology - MPC - AIR Vocal Distortion",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-vocal-distortion-glitch",
+  "plugin": "Vocal Distortion",
+  "style": "Glitch",
+  "folder": "AIR Music Technology - MPC - AIR Vocal Distortion",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-vocal-distortion-neon",
+  "plugin": "Vocal Distortion",
+  "style": "Neon",
+  "folder": "AIR Music Technology - MPC - AIR Vocal Distortion",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-vocal-distortion-sakura",
+  "plugin": "Vocal Distortion",
+  "style": "Sakura",
+  "folder": "AIR Music Technology - MPC - AIR Vocal Distortion",
+  "kind": "effect"
+ },
+ {
+  "id": "skin-vocal-distortion-street-stencil",
+  "plugin": "Vocal Distortion",
+  "style": "Street Stencil",
+  "folder": "AIR Music Technology - MPC - AIR Vocal Distortion",
+  "kind": "effect"
+ }
+]
